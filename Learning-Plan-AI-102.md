@@ -1,5 +1,3 @@
-# AI-102: Designing and Implementing an Azure AI Solution Certification - Learning Plan
-
 ## Learning Plan Overview:
 - **Duration:** 4 weeks (March 7 to March 31)
 - **Focus:** We'll cover all exam domains, including Azure AI, Cognitive Services, Machine Learning, and Bot Services.
